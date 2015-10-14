@@ -10,5 +10,4 @@ And some more text:
 1.  Take
 1.  a
 1.  step
-
-## And say goodbye
+1.  now
